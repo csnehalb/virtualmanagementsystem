@@ -339,25 +339,3 @@ src/
 └── server.js                 # Main server file
 ```
 
-### Adding New Features
-
-1. Create new route files in `src/routes/`
-2. Add middleware as needed in `src/middleware/`
-3. Update data models in `src/models/dataStore.js`
-4. Register routes in `src/server.js`
-
-## 📝 License
-
-This project is licensed under the ISC License.
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests if applicable
-5. Submit a pull request
-
-## 📞 Support
-
-For questions or issues, please check the API documentation at `http://localhost:3000/` when the server is running.
